@@ -1,0 +1,8 @@
+{
+  "name": "Remix Phòng Thí Nghiệm KHTN 3D",
+  "description": "Mô phỏng 3D tương tác PBR giới thiệu 6 dụng cụ hỗ trợ thí nghiệm Khoa học Tự nhiên: giá để ống nghiệm, kẹp gỗ, đĩa thủy tinh, ống dẫn khí, đũa thủy tinh và bát sứ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
